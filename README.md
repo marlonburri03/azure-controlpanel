@@ -40,6 +40,10 @@ The script checks that the Azure CLI is installed and signed in, then shows the 
 
 All options only read data, except option 10, which writes `resources.json` to the current folder. The results reflect the active subscription; switch it with `az account set --subscription <id>`.
 
+## License
+
+[MIT](LICENSE)
+
 ## Author
 
 Marlon Burri, [github.com/marlonburri03](https://github.com/marlonburri03)
